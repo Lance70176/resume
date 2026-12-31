@@ -31,9 +31,9 @@ const VARIANTS = {
       [REX_URL, 'resume-snake.master0987.com'],
       ['rex-lu-resume-en.pdf', 'snake-lu-resume-en.pdf'],
       ['rex-lu-resume.pdf', 'snake-lu-resume.pdf'],
-      ['snake-lu-resume-en.pdf"', 'snake-lu-resume-en.pdf?v=1"'],
+      ['snake-lu-resume-en.pdf"', 'snake-lu-resume-en.pdf?v=2"'],
       // PDF 改內容後要升版號，否則 CDN 會回舊檔（cf-purge token 沒有清快取權限）
-      ['snake-lu-resume.pdf"', 'snake-lu-resume.pdf?v=9"'],
+      ['snake-lu-resume.pdf"', 'snake-lu-resume.pdf?v=10"'],
       ['Rex Lu', 'Snake Lu'],
       ['REX LU', 'SNAKE LU'],
       ['ABOUT REX', 'ABOUT SNAKE'],
@@ -48,6 +48,15 @@ const VARIANTS = {
       ['<p>我最在意的是「錢不能錯」。跨系統的金流確認', '<p>因為有會計背景，我在工作中最在意的是「錢不能錯」。跨系統的金流確認'],
       ['<h2>Understand the business logic first, then make the system solid</h2>', '<h2>Understand the business logic first — that is what makes a system solid</h2>'],
       ['<p>What I care about most is that the money is never wrong.', '<p>With a background in accounting, what I care about most at work is that the money is never wrong.'],
+      // Snake 版補 IM 經驗（2026-12-31，獵頭職缺要求 IM 項目經驗；Rex 版維持原文）
+      ['<h3>台灣金融遊戲公司</h3><div class="role">技術部 Team Leader ・ 台北</div>', '<h3>台灣金融遊戲公司</h3><div class="role">技術部 Team Leader ・ 台北（含深圳出差）</div>'],
+      ['以 Go 開發大額訂單即時分流與對沖系統。', '以 Go 開發大額訂單即時分流與對沖系統。<b>深圳出差期間以 Go 開發公司自有 IM</b>，參考 SignalR 的即時通訊模式，從伺服器到收發端完成整套系統，供自家客戶使用。'],
+      ['developed a real-time routing and hedging system for large orders in Go.', 'developed a real-time routing and hedging system for large orders in Go. <b>On assignment in Shenzhen, built the company\'s own IM in Go</b>: modeled on SignalR\'s real-time messaging approach, complete from server to clients, and used by the company\'s own customers.'],
+      ['<li>Queue・排程・冪等設計</li>', '<li>Queue・排程・冪等設計</li><li>IM 即時通訊（Go 伺服器・TDLib）</li>'],
+      ['更新於 2026.10', '更新於 2026.12'],
+      ['<h3>Taiwan gaming fintech company</h3><div class="role">Engineering Team Leader · Taipei</div>', '<h3>Taiwan gaming fintech company</h3><div class="role">Engineering Team Leader · Taipei (with an assignment in Shenzhen)</div>'],
+      ['<li>Queues · scheduling · idempotency</li>', '<li>Queues · scheduling · idempotency</li><li>Instant messaging (Go server · TDLib)</li>'],
+      ['Updated Oct 2026', 'Updated Dec 2026'],
       ["'rex-explainer-muted'", "'snake-explainer-muted'"],
       // Snake 開場配音與 cues 不同，版本參數獨立（mp3／script.js 有 4 小時快取，混到 Rex 版的會對不上嘴型）；
       // 原始碼升 ?v=N 或重錄 Snake 開場時，要一起改這裡的來源字串與 s 後面的數字
@@ -66,7 +75,7 @@ const VARIANTS = {
     // Snake 開場念的名字不同，開場畫面元素的出現秒數跟著換
     cues: [['variants/snake/explainer/cues.json', 'explainer/script.js'], ['variants/snake/explainer/en/cues.json', 'explainer/en/script.js']],
     // index.html 裡 <!-- variant:名稱 --> … <!-- /variant:名稱 --> 整段換成 variants/snake/partials/名稱.html
-    partials: ['metrics', 'pipe', 'proof', 'datasrc', 'dspanel'],
+    partials: ['metrics', 'pipe', 'proof', 'impanel', 'imcard'],
   },
 }
 
