@@ -112,6 +112,7 @@ export default {
   ],
 
   impanel: [
+    ['>GitHub 下載最新版 →</a>', '>Download latest on GitHub →</a>'],
     ['aria-label="兩套 IM 架構動畫：上半部是 FoldLock，Telegram 雲端經 TDLib 同步到 SwiftUI 原生客戶端，並可外掛整合 Discord；下半部是 Go 自建 IM，兩端客戶端透過 Go 伺服器即時收發訊息"',
       'aria-label="Animation of two IM architectures: FoldLock, where the Telegram cloud syncs through TDLib to a native SwiftUI client with a Discord add-on; and a self-built Go IM, where two clients exchange messages through a Go server"'],
     ['IM 兩端都做過：自製 Telegram 客戶端，也用 Go 寫過整套伺服器',
@@ -161,6 +162,7 @@ export default {
   ],
 
   imcard: [
+    ['>GitHub 下載最新版 →</a>', '>Download latest on GitHub →</a>'],
     ['FoldLock：macOS 原生 Telegram 客戶端',
       'FoldLock: a native macOS Telegram client'],
     ['2026.11 – 至今',

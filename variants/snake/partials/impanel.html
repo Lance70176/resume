@@ -18,6 +18,8 @@
     .ds-cards h4{margin:0 0 6px;font-size:14.5px}
     .ds-cards p{margin:0;font-size:13px;color:var(--muted);line-height:1.65}
     .ds-cards b{color:var(--ink);font-weight:600}
+    .im-dl{display:inline-block;margin-top:6px;font-family:var(--f-mono);font-size:12px;font-weight:600;text-decoration:none;color:var(--accent)}
+    .im-dl:hover,.im-dl:focus-visible{text-decoration:underline}
     .ds-note{font-size:12px;color:var(--muted);margin:10px 0 0}
     @media print{.ds{break-inside:avoid;padding:10px 12px;margin:10px 0}.ds .ds-lead{font-size:11px;margin-bottom:6px}.ds-kpi{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:6px}.ds-kpi div{padding:5px 8px}.ds-kpi b{font-size:16px}.ds-kpi span{font-size:10px}.ds-stage{max-width:78%;margin:0 auto}.ds-cards{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:6px}.ds-cards div{padding:6px 8px}.ds-cards h4{font-size:11.5px;margin-bottom:2px}.ds-cards p{font-size:10px;line-height:1.5}.ds-note{font-size:9.5px;margin-top:4px}.ds-stage,.ds-kpi div,.ds-cards div{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
     </style>
@@ -60,7 +62,7 @@
 </g>
 </svg></div>
       <div class="ds-cards">
-        <div><h4>FoldLock：自製 Telegram 客戶端</h4><p>以 SwiftUI＋TDLib 從零開發的 macOS 原生 App，<b>不是 Fork 官方程式</b>。文字、圖片、影片、語音、貼圖、回覆、轉傳、@提及、已讀狀態與表情回應都能用，也支援私密聊天、多帳號切換與群組管理，還能外掛整合 Discord。</p></div>
+        <div><h4>FoldLock：自製 Telegram 客戶端</h4><p>以 SwiftUI＋TDLib 從零開發的 macOS 原生 App，<b>不是 Fork 官方程式</b>。文字、圖片、影片、語音、貼圖、回覆、轉傳、@提及、已讀狀態與表情回應都能用，也支援私密聊天、多帳號切換與群組管理，還能外掛整合 Discord。</p><a class="im-dl" href="https://github.com/Lance70176/Foldlock/releases/latest" rel="noopener">GitHub 下載最新版 →</a></div>
         <div><h4>IM 體驗與效能</h4><p>切換聊天採<b>本機歷史優先</b>，按下滑鼠就開始載入，往上捲動時預抓舊訊息，離開聊天室即釋放紀錄。輸入框處理好中文輸入法組字、多行與草稿；機器人的互動按鈕可直接在對話中操作。</p></div>
         <div><h4>Go 自建 IM：伺服器到客戶端</h4><p>2019 年任職台灣金融遊戲公司時，於<b>深圳出差期間用 Go 開發公司自有 IM</b>，參考 SignalR 的即時通訊模式，從伺服器到收發端做成完整一套，提供自家客戶使用。</p></div>
       </div>
